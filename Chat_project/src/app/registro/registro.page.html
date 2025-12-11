@@ -1,0 +1,20 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>registro</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">registro</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-input placeholder="Nombre de usuario" [(ngModel)]="nombreUsuario"></ion-input>
+  <ion-input placeholder="Nombre" [(ngModel)]="nombre"></ion-input>
+  <ion-input placeholder="Apellido" [(ngModel)]="apellido"></ion-input>
+  <ion-input placeholder="Correo Electrónico" [(ngModel)]="correo"></ion-input>
+  <ion-input placeholder="Contraseña" [(ngModel)]="contrasena1" type="password"></ion-input>
+  <ion-input placeholder="Confirmación contraseña" [(ngModel)]="contrasena2" type="password"></ion-input>
+  <ion-button (click)="registrar_usuario(nombreUsuario, nombre, apellido, correo, contrasena1, contrasena2)">Registrar</ion-button>
+</ion-content>

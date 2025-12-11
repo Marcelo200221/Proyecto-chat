@@ -1,0 +1,61 @@
+:host {
+  ion-content {
+    --padding-start: 16px;
+    --padding-end: 16px;
+    --padding-top: 12px;
+    --padding-bottom: 110px;
+  }
+}
+
+.loading {
+  text-align: center;
+  padding: 24px 0;
+  font-weight: 600;
+}
+
+.chat-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 100%;
+}
+
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.message-bubble {
+  background: #eef3ff;
+  border-radius: 14px;
+  padding: 10px 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.message-bubble .meta {
+  margin: 0 0 4px;
+  font-weight: 700;
+}
+
+.message-bubble .text {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.input-bar {
+  position: relative;
+  padding: 8px 16px 16px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #ffffff 35%);
+}
+
+.input-bar ion-item {
+  --background: #f4f6fb;
+  --border-color: transparent;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.input-bar ion-button {
+  margin-left: 8px;
+}

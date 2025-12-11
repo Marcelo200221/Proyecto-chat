@@ -1,0 +1,25 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>{{ chat?.nombre || 'Chat' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div *ngIf="cargando" class="loading">Cargando chat...</div>
+
+  <div *ngIf="!cargando" class="chat-body">
+    <div class="messages">
+      <div class="message-bubble" *ngFor="let mensaje of mensajes">
+        <p class="meta"><strong>{{ mensaje.usuario }}:</strong></p>
+        <p class="text">{{ mensaje.texto }}</p>
+      </div>
+    </div>
+
+    <div class="input-bar" slot="fixed">
+      <ion-item lines="none">
+        <ion-input placeholder="Mensaje" [(ngModel)]="mensaje"></ion-input>
+        <ion-button (click)="enviarMensaje()">Enviar</ion-button>
+      </ion-item>
+    </div>
+  </div>
+</ion-content>
