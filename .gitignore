@@ -1,0 +1,8 @@
+/env
+Chat_project/.angular
+Chat_project/node_modules
+chat/api/migrations
+chat/*/__pycache__
+chat/*/*/__pycache__
+chat/*/*/*/__pycache__
+
